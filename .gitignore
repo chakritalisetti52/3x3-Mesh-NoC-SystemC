@@ -1,0 +1,31 @@
+# Build products
+/bin/
+/build/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+
+# Python and editor caches
+__pycache__/
+*.py[cod]
+.vscode/.browse.VC.db
+.vscode/ipch/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
